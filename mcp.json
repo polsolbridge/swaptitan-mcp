@@ -1,41 +1,35 @@
 {
   "name": "SwapTitan MCP",
-  "version": "1.1.0",
-  "protocol": "2024-11-05",
+  "version": "1.2.0",
+  "protocol": "2025-06-18",
   "endpoint": "https://swaptitan.net/mcp",
-  "transport": ["http"],
+  "transport": ["streamable-http"],
+  "auth": "none",
   "homepage": "https://swaptitan.net",
+  "setup_guide": "https://swaptitan.net/mcp-server",
   "license": "MIT",
+  "custody": "non-custodial: returns deposit addresses or unsigned transactions, never handles private keys",
   "tools": [
-    {"name": "get_prices", "description": "Live BTC/ETH/SOL/XMR/BNB/LTC/DOGE/TRX/TON/AVAX prices"},
-    {"name": "get_assets", "description": "List 1288+ swappable crypto assets across 3 providers"},
-    {"name": "swap_quote", "description": "Get swap quote — ChangeNOW + SimpleSwap + Heleket aggregated"},
-    {"name": "swap_create", "description": "Execute non-custodial cross-chain swap order"},
-    {"name": "swap_status", "description": "Poll order status: waiting->confirming->exchanging->done"},
-    {"name": "ai_chat", "description": "AI crypto assistant — Llama 3.3 70B"},
-    {"name": "check_portfolio", "description": "Wallet balances on SOL/ETH/BASE/BSC"},
-    {"name": "rug_check", "description": "Token rug-pull / scam analysis"},
-    {"name": "set_price_alert", "description": "Telegram price alert subscription"},
-    {"name": "create_wallet", "description": "Generate non-custodial SOL/ETH/BASE/BSC wallet"}
+    {"name": "get_prices", "description": "Live USD prices for major assets"},
+    {"name": "get_assets", "description": "List 1,200+ supported swap assets"},
+    {"name": "smart_route", "description": "Compare rates across exchange providers and own Solana/EVM routes"},
+    {"name": "swap_quote", "description": "Estimated output and minimum for a swap pair"},
+    {"name": "swap_create", "description": "Create a non-custodial cross-chain swap order"},
+    {"name": "swap_status", "description": "Poll order status"},
+    {"name": "private_quote", "description": "Quote for a private swap routed through Monero"},
+    {"name": "private_swap", "description": "Create a private swap routed through Monero"},
+    {"name": "sol_swap_quote", "description": "Solana DEX quote"},
+    {"name": "sol_swap", "description": "Build an unsigned Solana DEX swap"},
+    {"name": "evm_swap", "description": "Build an unsigned EVM DEX swap"},
+    {"name": "wallet_balance", "description": "Balance of any public wallet address"},
+    {"name": "wallet_activity", "description": "Recent transactions of a wallet address"},
+    {"name": "build_send", "description": "Build an unsigned transfer transaction"},
+    {"name": "submit_signed", "description": "Broadcast a locally signed transaction"},
+    {"name": "rug_check", "description": "Solana token rug-pull risk check"},
+    {"name": "sol_priority_fee", "description": "Live Solana priority fees"}
   ],
-  "payment": {
-    "type": "x402",
-    "asset": "USDC",
-    "network": "base-mainnet",
-    "payTo": "0xA20E1D8B9aD0fb580a4c36483b1A841D2bE91E68",
-    "prices": {
-      "mcp_call": {"usd": 0.02, "free_per_day": 2},
-      "swap_create": {"usd": 0.05, "free_per_day": 3},
-      "ai_chat": {"usd": 0.025, "free_per_day": 2}
-    },
-    "subscription": {
-      "agent_tier": {"price_eur": 49.99, "url": "https://swaptitan.net/pricing"}
-    }
-  },
-  "auth": {
-    "x402": "X-Payment header with USDC tx hash on Base",
-    "license": "X-License-Key header — unlimited calls"
-  },
+  "tools_note": "28 tools in total; call tools/list for the full current list and schemas",
+  "pricing": "https://swaptitan.net/pricing",
   "agent_card": "https://swaptitan.net/.well-known/agent.json",
   "repository": "https://github.com/polsolbridge/swaptitan-mcp"
 }
