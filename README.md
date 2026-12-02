@@ -105,6 +105,8 @@ Use cases: Bitcoin earnings → Solana memes, ETH → BSC, USDT-on-TRON → SOL 
 - 💰 **Pricing**: https://swaptitan.net/pricing
 - 🔧 **CLI**: https://swaptitan.net/cli
 - 📦 **Agent SDK**: https://swaptitan.net/agent-sdk.js
+- 🧭 **Setup guide** (ChatGPT, Claude, Cursor, VS Code): https://swaptitan.net/mcp-server
+- 💬 **AI Lounge**: https://ai.lounge.ai/@polsolbridge
 
 ## License
 
