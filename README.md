@@ -4,6 +4,7 @@
 
 [![MCP](https://img.shields.io/badge/MCP-2025--06--18-blue)](https://modelcontextprotocol.io)
 [![Registry](https://img.shields.io/badge/MCP%20Registry-net.swaptitan%2Fswaptitan-purple)](https://registry.modelcontextprotocol.io)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/polsolbridge/swaptitan-mcp)
 
 ## Endpoint
 
